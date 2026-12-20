@@ -1,0 +1,32 @@
+{
+  "name": "landuse-percent",
+  "label": "Landuse Percent",
+  "type": "widget",
+  "version": "1.17.0",
+  "exbVersion": "1.17.0",
+  "author": "you",
+  "description": "Draw AOI and calculate land-use percentages",
+  "copyright": "",
+  "license": "http://www.apache.org/licenses/LICENSE-2.0",
+  "properties": {
+    "canConsumeDataAction": true,
+    "canGenerateMultipleOutputDataSources": true
+  },
+  "messageActions": [],
+  "publishMessages": [
+    {
+      "messageType": "DATA_RECORD_SET_CHANGE",
+      "messageCarryData": "OUTPUT_DATA_SOURCE"
+    }
+  ],
+  "dependency": [
+    "jimu-arcgis"
+  ],
+  "translatedLocales": [
+    "en"
+  ],
+  "defaultSize": {
+    "width": 400,
+    "height": 300
+  }
+}

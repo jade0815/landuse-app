@@ -1,0 +1,8 @@
+{
+  "level1LayerTitle": "112年國土利用調查_第1級分類",
+  "level2LayerTitle": "112年國土利用調查_第2級分類",
+  "level3LayerTitle": "112年國土利用調查_第3級分類",
+  "level1Field": "lcodec_c1",
+  "level2Field": "lcodec_c2",
+  "level3Field": "lcodec_c3"
+}
